@@ -1,0 +1,85 @@
+body {
+  margin: 0;
+  height: 100vh;
+  background: radial-gradient(circle, #0f2027, #000);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: sans-serif;
+}
+
+.container {
+  position: relative;
+  width: 450px;
+  height: 450px;
+}
+
+/* TIMER */
+.timer-box {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  padding: 35px;
+  border-radius: 20px;
+  background: rgba(255,255,255,0.08);
+  backdrop-filter: blur(10px);
+  text-align: center;
+  cursor: pointer;
+  box-shadow: 0 0 30px cyan;
+}
+
+#timer {
+  font-size: 52px;
+  color: cyan;
+  font-weight: bold;
+}
+
+#hint {
+  font-size: 14px;
+  color: #aaa;
+}
+
+/* AVATAR 🔥 */
+.avatar {
+  width: 110px;
+  height: 110px;
+
+  border-radius: 25%; /* 🔥 better than circle */
+  object-fit: cover;
+  object-position: center top; /* face visible */
+
+  position: absolute;
+  transition: all 0.4s ease;
+
+  box-shadow: 0 0 20px rgba(255,255,255,0.3);
+}
+
+/* Hover fun */
+.avatar:hover {
+  transform: scale(1.1);
+}
+
+/* Positions */
+.a1 { top: -130px; left: 50%; transform: translateX(-50%); }
+.a2 { top: 20%; right: -130px; }
+.a3 { bottom: 20%; right: -130px; }
+.a4 { bottom: -130px; left: 50%; transform: translateX(-50%); }
+.a5 { bottom: 20%; left: -130px; }
+.a6 { top: 20%; left: -130px; }
+
+/* FUN EMOTIONS */
+.sad {
+  transform: rotate(-5deg);
+}
+
+.cry {
+  animation: shake 0.4s infinite;
+}
+
+@keyframes shake {
+  0% { transform: translate(0); }
+  25% { transform: translate(2px,-2px); }
+  50% { transform: translate(-2px,2px); }
+  75% { transform: translate(2px,2px); }
+}
